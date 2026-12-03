@@ -37,4 +37,4 @@ The Smart Classroom Energy Saver is an IoT-based project designed to reduce unne
 Simulation completed using Wokwi.
 ## Circuit Diagram
 
-![Smart Classroom Energy Saver Circuit](circuit-diagram.png)
+![Smart Classroom Energy Saver Circuit](circuit-diagramm.png)
